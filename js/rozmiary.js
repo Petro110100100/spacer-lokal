@@ -1,0 +1,4 @@
+// Wielkości plików w KB, zapisane przy eksporcie; służą do paska wczytywania i listy tekstur.
+export const TEX = {"beton": 20, "brud": 73, "brud2": 69, "chleb": 9, "dab": 20, "dab_m": 9, "deska_sz": 7, "drewno": 84, "filtr": 6, "folia": 42, "gres": 11, "laminat": 11, "laminat_c": 10, "laminat_j": 12, "lastryko": 81, "lodowka": 7, "menu": 13, "napis": 44, "okleina": 12, "orzech": 21, "piec": 40, "placek": 17, "plama": 11, "plytki": 14, "plytki_wc": 12, "podloga": 19, "pomarancz": 11, "rozdzielnia": 3, "sklejka": 2, "sklejka_c": 8, "stol": 25, "sufit": 47, "tablica": 15, "tynk": 4, "ubytek": 5, "ulica": 9, "zaluzja": 1};
+export const LM = {"A_dzien": 270, "A_dzien_m": 109, "A_lampy": 247, "A_lampy_m": 108, "B_dzien": 191, "B_dzien_m": 74, "B_lampy": 163, "B_lampy_m": 71, "C_dzien": 110, "C_dzien_m": 44, "C_lampy": 101, "C_lampy_m": 44};
+export const DANE = {"scena": 42, "bryla": 618, "sondy": 274};
